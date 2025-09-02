@@ -1,0 +1,1 @@
+const ENDPOINT = 'https://formspree.io/f/mi-codigo'
